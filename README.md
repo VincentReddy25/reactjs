@@ -9,6 +9,7 @@
 - Props
   - Passing
   - Default Props
+  - Default Props
 - List and keys
 - React Router DOM
 - Hooks
