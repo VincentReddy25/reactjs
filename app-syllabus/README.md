@@ -21,17 +21,17 @@
 
 # Creating a React App
     (old)
-    npx create-react-app <app-name>
-    npm start
+    - npx create-react-app <app-name>
+    - npm start
 
     (latest)
-    npm create vite@latest
-    npm run dev
+    - npm create vite@latest
+    - npm run dev
 
     Setup:
-    cd 
-    npm i
-    npm run dev
+    - cd 
+    - npm i
+    - npm run dev
 
 
 # Task 1:
