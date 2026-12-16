@@ -1,22 +1,24 @@
 export default function callingProps() {
-    return(
+    return (
         <>
             <h1>Props</h1>
+
             <Props name="john" age="23" />
-            <PropsDestructuring name="doe" age="54" />
+            <PropsDestructuring name="doe" age="54" loc="hyd" dob='1/1' />
             <DefaultProps age="34" />
         </>
     )
 }
 
-export function Props(props) {
+export function Props(data) {
     return (
         <>
             <h3>Props</h3>
-            <p>{props.name} {props.age}</p>
+            <p>{data.name} {data.age}</p>
         </>
     )
 }
+
 
 
 export function PropsDestructuring({ name, age }) {
@@ -29,7 +31,7 @@ export function PropsDestructuring({ name, age }) {
 }
 
 
-export function DefaultProps({ name="user", age }) {
+export function DefaultProps({ name = "user", age }) {
     return (
         <>
             <h3>Default Props</h3>

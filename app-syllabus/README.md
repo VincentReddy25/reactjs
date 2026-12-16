@@ -21,22 +21,23 @@
 
 # Creating a React App
     (old)
-    > npx create-react-app <app-name>
-    > npm start
+    npx create-react-app <app-name>
+    npm start
 
     (latest)
-    > npm create vite@latest
-    > npm run dev
+    npm create vite@latest
+    npm run dev
+
     Setup:
-    > cd 
-    > npm i
-    > npm run dev
+    cd 
+    npm i
+    npm run dev
 
 
 # Task 1:
 
     Create a React App
-    > npx create-react-app <app-name>
+    npx create-react-app <app-name>
 
     Create 4 Components in src/components
     - Home.js
@@ -49,7 +50,7 @@
 
 # Installing tailwindcss-v4 in react 
 
-    > npm install tailwindcss @tailwindcss/vite
+    npm install tailwindcss @tailwindcss/vite
 
     - vite.config.js
 
@@ -67,7 +68,7 @@
         @import "tailwindcss";
 
 # Installing react-router-dom
-    > npm install react-router-dom
+    npm install react-router-dom
 
     - main.jsx
 

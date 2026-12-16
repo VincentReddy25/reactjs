@@ -17,10 +17,12 @@ export default function ConditionalRendering() {
         <>
             <h1>Conditional Rendering</h1>
             <p>The 'show' is set to {show ? "true" : "false"}</p>
-            <button onClick={() => setShow(!show)}>change isShow</button>
+            <button onClick={() => setShow(!show)}>change Show</button>
 
 
-            <button onClick={() => setDisplay(!display)}>{display ? "hide" : "show"} details</button>
+            <button onClick={() => setDisplay(!display)}>
+                {display ? "hide" : "show"} details
+            </button>
             {display && <ShowDetails />}
 
         </>

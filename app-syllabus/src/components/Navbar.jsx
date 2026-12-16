@@ -25,7 +25,7 @@ export default function Navbar() {
             </div>
 
             <Routes>
-                <Route path="/props" element={<Props />} />
+                <Route path="/" element={<Props />} />
                 <Route path="/props" element={<Props />} />
                 <Route path="/rendering" element={<ConditionalRendering />} />
                 <Route path="/hooks1" element={<Hooks1 />} />

@@ -3,6 +3,7 @@ import { useContext } from "react"
 
 export default function UsingData1() {
     const pokemons = useContext(DataContext)
+    
     return (
         <>
             <p>UsingData1.jsx - Data :</p>
