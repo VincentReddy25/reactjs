@@ -1,43 +1,43 @@
-# Syllabus
 
-- Installing Node
-- Creating React App (cra, vite)
-- Folder Structure
-- Fragments - <> </>
-- Components
-  - Functional Components
-- Props
-  - Passing
-  - Default Props
-  - Default Props
-- List and keys
-- React Router DOM
-- Hooks
-  - useState
-  - useEffect
+# Syllabus
+    - Installing Node
+    - Creating React App (cra, vite)
+    - Folder Structure
+    - Fragments - <> </>
+    - Components
+        - Functional Components
+    - Props
+        - Passing
+        - Default Props
+    - List and keys
+    - React Router DOM
+    - Hooks
+        - useState
+        - useEffect
+        - useRef
+        - useContext/ContextAPI
+
+
 
 # Creating a React App
+    (old)
+    - npx create-react-app <app-name>
+    - npm start
 
-- while naming app, Use lowercase letters and hyphens only (npm doesn’t allow spaces or capitals).
+    (latest)
+    - npm create vite@latest
+    - npm run dev
 
-  (old)
+    Setup:
+    - cd 
+    - npm i
+    - npm run dev
 
-  > npx create-react-app <app-name>
-  > npm start
-
-  (latest)
-
-  > npm create vite@latest
-  > npm run dev
-  > Setup:
-  > cd
-  > npm i
-  > npm run dev
 
 # Task 1:
 
     Create a React App
-    > npx create-react-app <app-name>
+    npx create-react-app <app-name>
 
     Create 4 Components in src/components
     - Home.js
@@ -47,9 +47,10 @@
 
     Render this in src/App.js
 
-# Installing tailwindcss-v4 in react
 
-    > npm install tailwindcss @tailwindcss/vite
+# Installing tailwindcss-v4 in react 
+
+    npm install tailwindcss @tailwindcss/vite
 
     - vite.config.js
 
@@ -67,8 +68,7 @@
         @import "tailwindcss";
 
 # Installing react-router-dom
-
-    > npm install react-router-dom
+    npm install react-router-dom
 
     - main.jsx
 
@@ -114,8 +114,3 @@
             </>
         )
     }
-
-# Projects
-
-- ToDo
-- Weather App
